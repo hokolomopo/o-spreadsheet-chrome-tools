@@ -39,19 +39,21 @@ tbcInjectStyle(/*css*/ `
         height: ${TBC_SIZE}px;
         padding: 0;
 
-        border: 1px solid rgba(0, 0, 0, 0.15);
+        border: none;
         border-radius: 4px;
         background: #fff;
-        color: #374151;
+        color: #017e84;
 
         cursor: pointer;
-        opacity: 0.45;
         pointer-events: auto;
-        transition: opacity 0.12s ease;
     }
 
     #tbcOverlay .tbcButton:hover {
-        opacity: 1;
+        background: #dee2e6;
+    }
+
+    #tbcOverlay .tbcButton:active {
+        background: #ced4da;
     }
 
     @media print {
@@ -80,8 +82,8 @@ function tbcCreateButton(title) {
     button.title = title;
     button.style.display = "none";
     button.innerHTML = /*html*/ `
-        <svg viewBox="0 0 16 16" width="11" height="11" aria-hidden="true">
-            <path fill="currentColor" d="M5.5 1.5A1.5 1.5 0 0 1 7 0h2a1.5 1.5 0 0 1 1.5 1.5V2h1A1.5 1.5 0 0 1 13 3.5v11A1.5 1.5 0 0 1 11.5 16h-7A1.5 1.5 0 0 1 3 14.5v-11A1.5 1.5 0 0 1 4.5 2h1v-.5Zm1 .5h3v-.5a.5.5 0 0 0-.5-.5H7a.5.5 0 0 0-.5.5V2Z"/>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true">
+            <path d="M360-240q-33 0-56.5-23.5T280-320v-480q0-33 23.5-56.5T360-880h360q33 0 56.5 23.5T800-800v480q0 33-23.5 56.5T720-240H360Zm0-80h360v-480H360v480ZM200-80q-33 0-56.5-23.5T120-160v-560h80v560h440v80H200Zm160-240v-480 480Z"/>
         </svg>`;
     tbcOverlay.append(button);
     return button;
