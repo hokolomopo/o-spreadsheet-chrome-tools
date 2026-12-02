@@ -6,12 +6,12 @@ function injectStyle(css) {
     document.head.append(style);
 }
 
-injectStyle(`
+injectStyle(/*css*/`
     .o_kanban_project_tasks .bg-warning {
         background-color: rgba(var(--danger-rgb)) !important;
     }
 
     .o_kanban_project_tasks .o_status_changes_requested {
-        color: rgba(var(--danger-rgb)) !important;
+        background-color: rgba(var(--danger-rgb)) !important;
     }
 `);
